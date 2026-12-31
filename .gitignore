@@ -1,0 +1,17 @@
+.env*
+*.log
+__pycache__/
+.venv/
+work*/
+models/
+outputs/
+*.html
+*.txt
+*.json
+*.mp3
+*.pdf
+*.docx
+*.pptx
+*.zip
+.DS_Store
+Thumbs.db
